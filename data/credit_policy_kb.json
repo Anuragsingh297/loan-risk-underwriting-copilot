@@ -1,0 +1,44 @@
+[
+  {
+    "policy_id": "POL-DTI-01",
+    "category": "Debt-to-Income Ratio",
+    "title": "High Debt-to-Income (DTI) Exposure Guidelines",
+    "content": "Applicants with a total Debt-to-Income (DTI) ratio above 40% face heightened cash-flow stress. Automated approval is restricted above 43% DTI unless supported by verified liquid reserves covering at least 6 months of debt service or a co-signer with strong credit."
+  },
+  {
+    "policy_id": "POL-LTI-02",
+    "category": "Loan Burden",
+    "title": "Loan-to-Income Affordability Threshold",
+    "content": "When requested loan principal exceeds 30% of gross annual income (loan_percent_income > 0.30), default probability increases sharply. Underwriters should evaluate tenor extension, principal reduction, or income verification via recent tax transcripts."
+  },
+  {
+    "policy_id": "POL-HIST-03",
+    "category": "Credit History",
+    "title": "Prior Historical Default & Thin Credit File Review",
+    "content": "A recorded historical default on bureau file (cb_person_default_on_file = Y) or a credit history shorter than 3 years triggers manual secondary underwriting. Risk-adjusted pricing or secured collateral is required for applicants with unresolved derogatory marks."
+  },
+  {
+    "policy_id": "POL-RATE-04",
+    "category": "Pricing & Grade",
+    "title": "Subprime Interest Rate & Risk Grade Escalation",
+    "content": "Loans assigned Grades D through G or carrying interest rates above 15% represent elevated expected credit loss. Underwriting memos must document specific risk mitigants such as stable employment tenure (>3 years) or homeownership equity."
+  },
+  {
+    "policy_id": "POL-UTIL-05",
+    "category": "Revolving Credit",
+    "title": "Credit Utilization & Liquidity Pressure",
+    "content": "Revolving credit utilization exceeding 70% signals active liquidity strain even in the absence of prior delinquencies. Underwriters should assess whether the requested loan consolidates high-APR revolving balances or adds incremental unsecured leverage."
+  },
+  {
+    "policy_id": "POL-EMP-06",
+    "category": "Income Stability",
+    "title": "Employment Tenure Verification Standard",
+    "content": "Borrowers with less than 12 months at their current employer require verification of prior continuous industry employment. Longer tenure (>5 years) acts as a positive compensating factor offsetting moderate DTI levels."
+  },
+  {
+    "policy_id": "POL-DEC-07",
+    "category": "Decision Tiers",
+    "title": "Risk Probability Action Tiers",
+    "content": "Model default probabilities are mapped to three operational tiers: Low Risk (<20% PD) eligible for instant approval; Moderate Risk (20%-45% PD) routed to manual underwriter review with conditional terms; High Risk (>45% PD) recommended for decline or collateralized counter-offer."
+  }
+]
