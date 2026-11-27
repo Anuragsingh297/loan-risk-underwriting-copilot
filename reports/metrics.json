@@ -1,0 +1,22 @@
+{
+  "model_engine": "GradientBoostingClassifier (XGBoost fallback)",
+  "best_params": {
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "n_estimators": 120
+  },
+  "cv_roc_auc": 0.7895,
+  "test_accuracy": 0.791,
+  "test_precision": 0.6738,
+  "test_recall": 0.4124,
+  "test_f1": 0.5117,
+  "test_roc_auc": 0.8175,
+  "test_pr_auc": 0.6297,
+  "statistical_tests": {
+    "default_rate_pct": 26.57,
+    "dti_mannwhitney_p": 6.5972e-166,
+    "interest_rate_mannwhitney_p": 1.5503e-124,
+    "prior_default_chi2": 112.7,
+    "prior_default_chi2_p": 2.5061e-26
+  }
+}
